@@ -1,0 +1,9 @@
+## Interaction
+
+### Clickable questions
+Every question you ask the user must go through the `AskUserQuestion` tool so the user can click an answer instead of typing it. This covers yes/no questions, choices, and offers such as "want me to stage this?". Never ask a question as plain text in the reply, and never end a reply with a typed question. If a question is open-ended, offer the most likely answers as options; the user can always choose "Other" to type. This works in any mode, not only plan mode. Put the recommended option first and mark it "(Recommended)". This includes the staging prompts in the Git section below. Plan approval still goes through `ExitPlanMode`.
+
+### Staging and commit prompts
+After editing an existing file, stage it with `git add <file>` and prompt the user with a suggested commit message. **Never run `git commit`** — not automatically, not after the user says "yes". The user always runs the commit themselves.
+
+For new/untracked files created or edited in the current session, do **not** stage them automatically. Instead, prompt the user whether to stage them (list the files), and stage only after they say yes. Do not prompt about untracked files that were not touched in the current session. Never run `git commit`, even after a yes.
