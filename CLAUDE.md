@@ -4,6 +4,20 @@ Tony Wilhelm (GitHub: TonyWSQL), a.k.a. **V-RodDBA**. DBA by trade, traveler by 
 
 This repo holds his presentations, speaking material, events, and blog drafts. The blog lives at Blogger under the brand **V-RodDBA on 2 wheels... until tempdb fills the disk**. Blog authoring rules are in `blogposts/CLAUDE.md`.
 
+## Vehicles
+
+- 2026 Hyundai Santa Cruz Limited
+- 2003 Volkswagen Jetta TDI
+- 2013 Harley-Davidson VRSCF (V-Rod Muscle)
+- MC-10 custom trailer
+
+### Preferred fuel stops
+
+- Buc-ee's
+- Costco
+- Payless/Kroger
+- Speedway
+
 ## Interaction
 
 ### Clickable questions
