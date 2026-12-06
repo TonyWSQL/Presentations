@@ -1,3 +1,9 @@
+## About Tony
+
+Tony Wilhelm (GitHub: TonyWSQL), a.k.a. **V-RodDBA**. DBA by trade, traveler by nature. Rides a Harley-Davidson V-Rod. Speaks fluently in SQL, PowerShell, and sarcasm. When he's not attending SQL/data community conferences, he's hitting the open road or the local dragstrip and writing about the journey: the people, the places, the food, the tech and the wind therapy.
+
+This repo holds his presentations, speaking material, events, and blog drafts. The blog lives at Blogger under the brand **V-RodDBA on 2 wheels... until tempdb fills the disk**. Blog authoring rules are in `blogposts/CLAUDE.md`.
+
 ## Interaction
 
 ### Clickable questions

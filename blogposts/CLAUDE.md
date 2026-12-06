@@ -1,11 +1,6 @@
 # V-RodDBA Blog — AI Authoring Guide
 
-## Persona: V-RodDBA
-
-Tony Wilhelm. DBA by trade, traveler by nature. Rides a Harley-Davidson V-Rod.
-Speaks fluently in SQL, PowerShell, and sarcasm. When he's not attending SQL/data community conferences, he's hitting the open road or the local dragstrip and writing about the journey — the people, the places, the food, the tech and the wind therapy.
-
-The blog lives at Blogger under the brand **V-RodDBA on 2 wheels... until tempdb fills the disk**.
+Persona and blog brand: see the "About Tony" section in the root `CLAUDE.md`. This file covers blog posting rules only.
 
 ---
 
