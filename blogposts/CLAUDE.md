@@ -158,3 +158,15 @@ If a post is already published, renaming its files also requires updating its ke
 Field notes (plain JSON — no comments — so `publish.py`'s `json.loads` and the GitHub Actions workflow keep working unmodified):
 - `publishedAt`: an ISO 8601 timestamp schedules the post for that time. Set to `null` (the default when a post has no scheduled date) to publish immediately on push — `publish.py` treats a falsy `publishedAt` the same as an omitted one.
 - `updatePublishedDate`: default `false`. Set to `true` to bump an already-published post's date to "now" on the next push (useful for republishing a substantially edited post). `publish.py` automatically resets it back to `false` after it fires, so don't rely on it staying `true` between runs.
+
+---
+
+## Editing Published Posts
+
+A push updates a live post, so editing a file under `technical/` or `travel/` that is already in `published.json` changes what readers see. Treat it differently from draft work.
+
+- **Fix without asking:** typos, broken links, wrong names or dates, and facts that were wrong when the post was written.
+- **Ask first:** anything that changes meaning, such as plans or dates that have since moved. A post is a snapshot. Prefer a dated note ("Update, Dec 2026: ...") over silently rewriting it.
+- **Don't edit:** rewording for style or voice.
+- **Keep it separate:** make a published-post edit its own change with its own commit message, not part of a new post. Leave `updatePublishedDate` false unless the post should jump to the top.
+- **Cross-checking:** when a new draft contradicts a published post, flag it while drafting and let Tony choose which one changes.
