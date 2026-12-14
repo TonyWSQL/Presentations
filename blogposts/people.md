@@ -24,6 +24,7 @@ Check here before writing any post that names someone from the #SQLFamily. Link 
 | Peter Shore | https://www.linkedin.com/in/petershore | LinkedIn. #SQLFamily sushi, PASS Summit 2026 |
 | Eric Peterson | https://www.linkedin.com/in/eric-peterson-sqleap1725 | LinkedIn. #SQLFamily sushi, PASS Summit 2026 |
 | Amy Abel | https://amyabelsql.com/ | #SQLFamily sushi, PASS Summit 2026 |
+| Ben Miller | https://www.dbaduck.com/ | DBA Duck. His PowerShell precon is where I started learning PowerShell. Sat in on two of my talks and gave feedback |
 
 ## Mentioned in posts without a confirmed link
 
