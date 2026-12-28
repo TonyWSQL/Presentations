@@ -11,6 +11,19 @@ This repo holds his presentations, speaking material, events, and blog drafts. T
 - 2013 Harley-Davidson VRSCF (V-Rod Muscle)
 - MC-10 custom trailer
 
+### Preferred hotels
+ - Hilton Family Hotels
+ - 10x-point brands (Hilton, Hilton Garden Inn, DoubleTree, Embassy Suites, Hampton Inn, Tapestry, Graduate)
+ - Avoid hotels under remodel/construction
+ - Trailer/bike parking: room for the MC-10 trailer, or a spot in view of the room; avoid low-clearance garages (when towing)
+ - Free parking (no daily lot or valet fees)
+ - Close to the conference venue (walkable or a short drive)
+ - Book direct through Hilton Honors for points and status perks
+ - Fallback: Marriott family hotels if no Hilton is available
+ 1. Embassy Suites & Hampton Inn
+ 2. Hilton Garden Inn & Full-Service Hilton / Tapestry / Graduate
+
+
 ### Preferred fuel stops
 
 - Buc-ee's
